@@ -1,0 +1,1 @@
+{"allowlist_only":true,"data_dir":"~/workspace/wechat-bridge/data","owner_binding_window_seconds":600,"poll_interval_seconds":5,"proactive_push":true,"reply":{"max_bubbles":3,"max_merge_rounds":3,"merge_bursts":true},"watchdog":{"check_interval_minutes":5,"enabled":true,"stale_threshold_minutes":30}}
