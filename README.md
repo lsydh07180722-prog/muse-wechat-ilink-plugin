@@ -1,0 +1,2 @@
+# muse-wechat-ilink-plugin
+.
